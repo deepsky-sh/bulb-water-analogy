@@ -1,6 +1,6 @@
 {
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "공시가격 사이트에 연결하지 못했습니다: fetch failed",
   "complexes": [
     {
       "name": "장미1차",
@@ -29,5 +29,5 @@
   ],
   "units": [],
   "remindersSent": [],
-  "updatedAt": "2026-11-16T19:37:29.410Z"
+  "updatedAt": "2026-11-30T08:24:51.639Z"
 }
